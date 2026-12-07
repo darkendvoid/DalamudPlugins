@@ -3,7 +3,7 @@
     "Author": "darkendvoid",
     "Name": "Automator",
     "InternalName": "Automator",
-    "AssemblyVersion": "1.5.1.0",
+    "AssemblyVersion": "1.5.2.0",
     "Description": "Automator builds long-running routines out of plugins and its own actions. Lay out a sequence of steps, loops and If blocks, press Start, and it runs them top to bottom, over and over, until you stop it.\n\nActions:\n- Gather: a GatherBuddy Reborn auto-gather list, waiting for timed nodes.\n- Craft: an Artisan crafting list, checking food and potions first.\n- Turn In Gathered / Crafted Collectables: trades collectables for scrips at the appraiser you pick (or the nearest), spending scrips on your Buy list before you hit the cap.\n- Grand Company Turn-in: AutoRetainer's expert delivery.\n- Sell: sells a Sell list through your retainers, to vendors or on the market board.\n- Buy: tops a Buy list up from NPC vendors (gil, seals or scrips) and the market board, cross-world in your data center if it's cheaper.\n- Withdraw Gil: takes your retainers' gil above an amount you set, to keep buying.\n- Entrust to Retainers: AutoRetainer's Quick Entrust at a summoning bell, skipped when nothing in the bags matches a retainer's entrust plan.\n- Run Sequence, Run SomethingNeedDoing Script, Wait, Stop and Log Out.\n\nRepeat loops run a set number of times; While loops run as long as gil, Company Seals, scrips, an item count or what's gatherable now on a gather list meets a condition; If blocks run once when it does, or their Else when it doesn't.\n\nNeeds Lifestream and vnavmesh. GatherBuddy Reborn, Artisan, AutoRetainer and SomethingNeedDoing are needed only by the actions that use them; the Plugins tab installs them. /automator opens the main window; a floating window has Start, Pause and Stop.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/darkendvoid/automator",
@@ -19,11 +19,11 @@
     "IconUrl": "https://raw.githubusercontent.com/darkendvoid/automator/main/Automator/images/icon.png",
     "Punchline": "Chain gathering, crafting, turn-ins, buying and selling into one long-running routine.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/darkendvoid/automator/releases/download/v1.5.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/darkendvoid/automator/releases/download/v1.5.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/darkendvoid/automator/releases/download/v1.5.1.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/darkendvoid/automator/releases/download/v1.5.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/darkendvoid/automator/releases/download/v1.5.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/darkendvoid/automator/releases/download/v1.5.2.0/latest.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796664296,
-    "Changelog": "Fixes from a full code review. Entrust to Retainers no longer revisits retainers whose inventory is full or whose plan leaves an item out, waits for AutoRetainer's own bell work, and resumes correctly. Market board: price caps use recent sales only, and the summary no longer fails after a resume. Collectables: hand-ins are counted correctly when lower-collectability copies are in the bags. Buy: a vendor that doesn't stock an item no longer loops. Sell: lists normal-quality stacks before HQ. IPC: Start resumes a paused run, and StateChanged is sent after the change completes. Drag-and-drop highlights only the real drop target; SND macros keep following renames after a restart. Docs corrected."
+    "LastUpdate": 1796664938,
+    "Changelog": "Automator's windows now follow Dalamud's UI scale setting. Number boxes save once you stop changing them instead of on every click. The Plugins tab no longer asks to add a repository when another enabled repository already offers the plugin."
   }
 ]
