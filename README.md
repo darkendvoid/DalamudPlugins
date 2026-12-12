@@ -19,6 +19,8 @@ A custom plugin repository for [Dalamud](https://github.com/goatcorp/Dalamud) (X
 | Plugin | What it does |
 | --- | --- |
 | [Automator](https://github.com/darkendvoid/automator) | Chains gathering, crafting, collectable and Grand Company turn-ins, buying, selling and SomethingNeedDoing macros into one long-running routine. Needs Lifestream and vnavmesh. |
+| [Ocean Fisher](https://github.com/darkendvoid/ocean-fisher) | Ocean fishing end to end: picks a voyage, boards, fishes all three stops with a data-driven strategy and desynthesizes the catch. Needs Lifestream and vnavmesh. |
+| [Battle Stats](https://github.com/darkendvoid/battle-stats) | Live DPS, HPS, damage, healing and damage taken for your party, in a full table or a small meter. |
 
 Downloads come from each plugin's GitHub releases. Third-party plugins aren't supported by the Dalamud team;
 report problems on the plugin's own GitHub page.
