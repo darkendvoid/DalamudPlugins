@@ -59,7 +59,7 @@
     "Author": "darkendvoid",
     "Name": "Ocean Fisher",
     "InternalName": "OceanFisher",
-    "AssemblyVersion": "0.1.41.0",
+    "AssemblyVersion": "0.1.42.0",
     "Description": "Ocean Fisher does Ocean Fishing end to end, with no profiles to make. It picks the next voyage from the game's schedule, pauses Automator, switches to your Fisher gearset, travels to Limsa Lominsa, tops up bait, registers with Dryskthota and boards.\n\nOn deck it walks to the railing and fishes all three stops with a strategy built from fish data, for the goal you choose: Points, Missing from fish log, or Leveling. It uses Double and Triple Hook, Identical Cast, Thaliak's Favor and cordials when they pay off, and chases intuition and spectral-current fish. Auto-join can take voyage after voyage.\n\nAfter the voyage it desynthesizes every ocean fish that isn't legendary, restores your gearset, switches AutoHook back on and resumes Automator.\n\nNeeds Lifestream and vnavmesh. Automator and AutoHook are optional. Points for the Thavnairian coast are estimates until learned in play. /oceanfisher (or /ofish) opens the main window.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/darkendvoid/ocean-fisher",
@@ -75,11 +75,11 @@
     "IconUrl": "https://raw.githubusercontent.com/darkendvoid/ocean-fisher/main/OceanFisher/images/icon.png",
     "Punchline": "Ocean fishing end to end: picks a voyage, boards, fishes with a data-driven strategy and desynthesizes the catch.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/darkendvoid/ocean-fisher/releases/download/v0.1.41.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/darkendvoid/ocean-fisher/releases/download/v0.1.41.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/darkendvoid/ocean-fisher/releases/download/v0.1.41.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/darkendvoid/ocean-fisher/releases/download/v0.1.42.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/darkendvoid/ocean-fisher/releases/download/v0.1.42.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/darkendvoid/ocean-fisher/releases/download/v0.1.42.0/latest.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797222000,
-    "Changelog": "Fishes for spectral currents: before a stop's current, the zone's Spectral fish (whose catch may start one) sets the bait, and intuition chases for points wait until the current has come (missing fish still first). Prize Catch used for points: large fish are worth double."
+    "LastUpdate": 1797222992,
+    "Changelog": "Identical Cast in a spectral current counts the GP Thaliak's Favor and a cordial can put back before the Triple Hook (each only when enabled; a cordial only when off its recast), so it works at max GP below 1050."
   }
 ]
